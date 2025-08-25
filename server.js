@@ -964,10 +964,10 @@ let server;
 if (process.env.NODE_ENV !== 'test') {
   server = app.listen(PORT, '0.0.0.0', () => {
     console.log(`✅ MDCAT Past Paper Generator Server v3.1.0`);
-    console.log(`🌐 Running on: http://localhost:${PORT}`);
+    console.log(`🌐 Server running on port ${PORT}`);
     console.log(`🔐 API Key: ${process.env.GEMINI_API_KEY ? '✅ CONFIGURED' : '❌ MISSING'}`);
     console.log(`🌟 Environment: ${process.env.NODE_ENV || 'development'}`);
-    console.log(`📊 Health check: http://localhost:${PORT}/health`);
+    console.log(`📊 Health check available at /health`);
     console.log(`📚 Syllabus coverage: ${Object.keys(MDCAT_SYLLABUS).length} subjects`);
     console.log(`🎯 Ready to generate questions!`);
     console.log(`🔧 Fixed: Topic-wise and Subject-wise generation!`);
